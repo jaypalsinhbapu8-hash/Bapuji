@@ -1,10 +1,10 @@
 import os
 
-API_ID = os.environ.get("API_ID", "")
+API_ID = os.environ.get("API_ID", "21201224")
 
-API_HASH = os.environ.get("API_HASH", "")
+API_HASH = os.environ.get("API_HASH", "6279f81c0cc0ce6a42e155f3e6cfb7a6")
 
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "")
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "8515588297:AAG9rWzq1SQN_jinaUHtW_ThQXVCDCi3weA")
 
 PASS_DB = int(os.environ.get("PASS_DB", "721"))
 

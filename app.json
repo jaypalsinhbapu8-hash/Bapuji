@@ -12,15 +12,15 @@
     "stack": "container",
     "env": {
         "API_ID": {
-            "description": "Enter your api id",
+            "description": "21201224",
             "required": true
         },
         "API_HASH": {
-            "description": "Enter your api hash",
+            "description": "6279f81c0cc0ce6a42e155f3e6cfb7a6",
             "required": true
         },
         "BOT_TOKEN": {
-            "description": "Enter your bot token",
+            "description": "8515588297:AAG9rWzq1SQN_jinaUHtW_ThQXVCDCi3weA",
             "required": true
         }
     },
